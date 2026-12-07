@@ -22,6 +22,7 @@
  
 | Project | Tech | Summary |
 |--------|------|---------|
+| **Nearby Teacher** | Flutter, Firebase | Students find teachers and institutes by subject and location, compare tuition fees, and get in touch through in-app chat, calls, or WhatsApp. |
 | **Jyotish Rahasya** | Flutter |  Astrology app with web socket |  10K installs
 | **NFDP (Govt. App)** | Flutter, Go Router, Encryption | National Fisheries app with Aadhaar/PAN auth, >18K downloads |
 | **Online Canteen App** | Flutter, Firebase | Grocery + food delivery with real-time stock/orders, >10K installs |
