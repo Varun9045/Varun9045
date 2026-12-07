@@ -23,6 +23,8 @@
 | Project | Tech | Summary |
 |--------|------|---------|
 | **Nearby Teacher** | Flutter, Firebase | Students find teachers and institutes by subject and location, compare tuition fees, and get in touch through in-app chat, calls, or WhatsApp. |
+| **Apna Saathi** | Flutter | Residents can manage visitor entry, book shared amenities, receive community updates, and contact their society’s helpdesk. |
+| **Ace of Hearts Project** | Flutter | Families can sign up for community service events, track volunteer hours, and follow each child’s milestones. |
 | **Jyotish Rahasya** | Flutter |  Astrology app with web socket |  10K installs
 | **NFDP (Govt. App)** | Flutter, Go Router, Encryption | National Fisheries app with Aadhaar/PAN auth, >18K downloads |
 | **Online Canteen App** | Flutter, Firebase | Grocery + food delivery with real-time stock/orders, >10K installs |
