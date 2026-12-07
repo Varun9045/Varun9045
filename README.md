@@ -33,6 +33,16 @@
 
 ---
 
+### 🎓 About Nearby Teacher
+
+Nearby Teacher is a Flutter app that helps students find a teacher or institute for the subject they want to learn. Students can start with nearby profiles or choose another city when looking for online lessons.
+
+- **Find the right class.** Profiles show subjects, tuition fees, and whether lessons take place online, at the teacher’s location, or at the student’s home.
+- **Ask about lessons.** Students can message a teacher in the app, call, or open WhatsApp directly from the profile.
+- **Share a recommendation.** A profile link opens the same teacher’s profile for someone who already has the app.
+
+---
+
 ### 📱 About **Manthan**
 
 **Manthan** is a unique mobile application built with Flutter and AI integration. Inspired by Dream11, it combines **fantasy politics**, **e-learning**, and **interactive games** to offer an engaging platform. Users build teams using **politicians** and participate in games like:
